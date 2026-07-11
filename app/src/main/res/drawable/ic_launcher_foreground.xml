@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Beautiful Emerald Shield Background representing Victory and Soccer field -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,18 C70,18 82,26 82,36 C82,62 54,90 54,90 C54,90 26,62 26,36 C26,26 38,18 54,18 Z" />
+        
+    <!-- Shining Prediction Star at the top center of the shield -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 L57.5,34.5 H66.5 L59.5,40 L62,48.5 L54,43.5 L46,48.5 L48.5,40 L41.5,34.5 H50.5 Z" />
+        
+    <!-- Soccer Ball in the center of the shield -->
+    <path
+        android:fillColor="#0A0F1D"
+        android:pathData="M54,54 C59.5,54 64,58.5 64,64 C64,69.5 59.5,74 54,74 C48.5,74 44,69.5 44,64 C44,58.5 48.5,54 54,54 Z" />
+        
+    <!-- Soccer Ball White Grid Panels -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000"
+        android:pathData="M54,54 L54,58 L49.5,61 M54,74 L54,70 L58.5,67 M44,64 L48.5,64 L49.5,61 M64,64 L59.5,64 L58.5,67 M49.5,61 L54,64 L58.5,67 M48.5,64 L54,70" />
+</vector>
